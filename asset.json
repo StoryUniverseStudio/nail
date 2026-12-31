@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.8.0/asset.schema.json",
+  "schema": 1,
+  "name": "nail",
+  "title": "Nail",
+  "description": "A fingernail and toenail material for Blender and Cycles.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/nail",
+  "tags": ["character", "finger", "human", "nail", "toe"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {
+        "name": "Nail",
+        "kind": "material",
+        "file": "Nail.blend",
+        "attributes": ["Shine", "Tone", "nail across", "nail end", "nail moon", "old", "rest"]
+      }
+    ]
+  }
+}
